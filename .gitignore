@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Generated RAG data and PDFs
+data/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
